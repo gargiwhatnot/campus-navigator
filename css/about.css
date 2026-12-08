@@ -1,0 +1,699 @@
+/* =================================
+   ABOUT PAGE
+================================= */
+
+.about-intro {
+    padding: 85px 8% 55px;
+    background: #FFF8E9;
+}
+
+.about-intro h1 {
+    font-size: clamp(65px, 9vw, 115px);
+    line-height: 0.9;
+    letter-spacing: -6px;
+    margin: 25px 0;
+    color: #242424;
+}
+
+.about-intro h1 span {
+    color: #3155E7;
+}
+
+.about-intro p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   CREATOR ID SECTION
+================================= */
+
+.creator-section {
+    padding: 45px 8% 100px;
+    background: #FFF8E9;
+}
+
+
+/* ID CARD */
+
+.id-card {
+    position: relative;
+
+    width: 100%;
+    max-width: 1200px;
+    min-height: 570px;
+
+    margin: auto;
+    padding: 35px 45px;
+
+    background: #F3A6B8;
+
+    border: 3px solid #242424;
+    border-radius: 12px;
+
+    box-shadow: 12px 12px 0 #3155E7;
+
+    overflow: visible;
+}
+
+
+/* CARD HEADER */
+
+.id-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-bottom: 22px;
+    border-bottom: 2px solid #242424;
+}
+
+.id-card-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.mini-logo {
+    background: #3155E7;
+    color: white;
+
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.id-card-brand strong {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.id-card-brand small {
+    display: block;
+    margin-top: 5px;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.card-label {
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+
+/* CARD CONTENT */
+
+.id-card-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+
+    padding: 45px 0 30px;
+}
+
+
+/* PERSONAL DETAILS */
+
+.id-small-label {
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.id-details h2 {
+    font-size: clamp(65px, 8vw, 100px);
+    line-height: 0.95;
+    letter-spacing: -6px;
+    margin: 15px 0 25px;
+}
+
+.id-details h2 span {
+    color: #3155E7;
+}
+
+.id-divider {
+    width: 75px;
+    height: 6px;
+    background: #3155E7;
+    margin-bottom: 25px;
+}
+
+.id-field {
+    margin-bottom: 18px;
+}
+
+.id-field span,
+.skill-heading {
+    display: block;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.id-field strong {
+    font-size: 14px;
+}
+
+
+/* SKILLS */
+
+.skill-area {
+    margin-top: 30px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.skill-tags span {
+    background: #FFF8E9;
+    border: 1.5px solid #242424;
+    border-radius: 30px;
+
+    padding: 8px 13px;
+
+    font-size: 10px;
+    font-weight: 800;
+}
+
+
+/* =================================
+   PHOTO POP-OUT
+================================= */
+
+.id-photo-area {
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 350px;
+}
+
+.photo-frame {
+    position: relative;
+
+    width: 260px;
+    height: 320px;
+
+    background: #F5D96B;
+
+    border: 3px solid #242424;
+
+    padding: 10px;
+
+    transform: rotate(4deg);
+
+    box-shadow: 8px 8px 0 #242424;
+
+    z-index: 2;
+}
+
+.creator-photo {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border: 2px solid #242424;
+
+    display: block;
+}
+
+
+/* PHOTO CAPTION */
+
+.photo-caption {
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    z-index: 4;
+
+    background: #3155E7;
+    color: white;
+
+    padding: 12px 18px;
+
+    font-size: 12px;
+    font-weight: 900;
+
+    transform: rotate(8deg);
+}
+
+.photo-caption span {
+    font-size: 18px;
+}
+
+
+/* PHOTO STICKER */
+
+.photo-sticker {
+    position: absolute;
+
+    bottom: 0;
+    right: 0;
+
+    z-index: 4;
+
+    background: #F5D96B;
+
+    border: 2px solid #242424;
+    border-radius: 50%;
+
+    width: 75px;
+    height: 75px;
+
+    display: grid;
+    place-items: center;
+
+    font-size: 12px;
+    font-weight: 900;
+
+    transform: rotate(-12deg);
+}
+
+
+/* =================================
+   DECORATIVE STARS
+================================= */
+
+.card-star {
+    position: absolute;
+
+    font-size: 28px;
+    color: #3155E7;
+
+    z-index: 5;
+}
+
+.star-1 {
+    top: -18px;
+    left: 18%;
+}
+
+.star-2 {
+    top: 30%;
+    left: -15px;
+}
+
+.star-3 {
+    top: -15px;
+    right: 25%;
+    color: #F05A45;
+}
+
+.star-4 {
+    right: -16px;
+    top: 35%;
+    color: #F5D96B;
+}
+
+.star-5 {
+    bottom: -15px;
+    left: 35%;
+    color: #F05A45;
+}
+
+.star-6 {
+    bottom: 20px;
+    right: 10%;
+}
+
+
+/* =================================
+   CARD FOOTER
+================================= */
+
+.id-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding-top: 20px;
+
+    border-top: 2px solid #242424;
+}
+
+.barcode {
+    font-family: monospace;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.id-card-footer > span {
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.verified-stamp {
+    background: #A9D9CA;
+
+    border: 1.5px solid #242424;
+    border-radius: 30px;
+
+    padding: 10px 14px;
+}
+
+
+/* CARD CAPTION */
+
+.card-caption {
+    display: flex;
+    justify-content: space-between;
+
+    max-width: 1200px;
+    margin: 35px auto 0;
+
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+
+/* =================================
+   ABOUT STORY
+================================= */
+
+.about-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+
+    padding: 120px 10%;
+
+    background: #F3EBDD;
+}
+
+.story-heading h2 {
+    font-size: clamp(55px, 6vw, 80px);
+    line-height: 0.95;
+    letter-spacing: -4px;
+    margin-top: 25px;
+}
+
+.story-heading h2 span {
+    color: #3155E7;
+}
+
+.story-content {
+    padding-top: 35px;
+}
+
+.story-content p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.story-content .story-highlight {
+    color: #242424;
+    font-size: 23px;
+    font-weight: 900;
+    line-height: 1.4;
+}
+
+
+/* =================================
+   INTERESTS
+================================= */
+
+.creator-interests {
+    padding: 110px 8%;
+    background: #FFF8E9;
+}
+
+.creator-interests h2 {
+    font-size: clamp(50px, 6vw, 75px);
+    line-height: 0.95;
+    letter-spacing: -4px;
+    margin: 25px 0 50px;
+}
+
+.creator-interests h2 span {
+    color: #3155E7;
+}
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.interest-card {
+    position: relative;
+
+    min-height: 250px;
+    padding: 30px;
+
+    border: 2px solid #242424;
+    border-radius: 15px;
+
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.interest-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 6px 6px 0 #242424;
+}
+
+.interest-card > span {
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.interest-card h3 {
+    font-size: 25px;
+    margin: 35px 0 12px;
+}
+
+.interest-card p {
+    font-size: 12px;
+    line-height: 1.7;
+    max-width: 220px;
+}
+
+.interest-card b {
+    position: absolute;
+    right: 25px;
+    bottom: 20px;
+
+    font-size: 40px;
+}
+
+.interest-blue {
+    background: #B8C6F7;
+}
+
+.interest-pink {
+    background: #F3A6B8;
+}
+
+.interest-yellow {
+    background: #F5D96B;
+}
+
+
+/* =================================
+   ENDING SECTION
+================================= */
+
+.about-ending {
+    position: relative;
+
+    padding: 110px 8%;
+    text-align: center;
+
+    background: #3155E7;
+    color: white;
+
+    overflow: hidden;
+}
+
+.about-ending > span {
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.about-ending h2 {
+    font-size: clamp(55px, 8vw, 95px);
+    line-height: 0.95;
+    letter-spacing: -5px;
+    margin: 30px 0;
+}
+
+.about-ending h2 span {
+    color: #F5D96B;
+}
+
+.about-explore-btn {
+    display: inline-block;
+
+    padding: 17px 25px;
+
+    background: #F5D96B;
+    color: #242424;
+
+    border: 2px solid #242424;
+    border-radius: 40px;
+
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 900;
+
+    transition: transform 0.2s ease;
+}
+
+.about-explore-btn:hover {
+    transform: translateY(-5px);
+}
+
+.ending-star {
+    position: absolute;
+    right: 12%;
+    top: 20%;
+
+    font-size: 75px;
+    color: #F3A6B8;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 850px) {
+
+    .id-card {
+        padding: 30px;
+    }
+
+    .id-card-content {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 20px;
+    }
+
+    .photo-frame {
+        width: 210px;
+        height: 270px;
+    }
+
+    .about-story {
+        gap: 40px;
+        padding: 90px 7%;
+    }
+
+    .interest-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .about-intro {
+        padding: 65px 7% 35px;
+    }
+
+    .about-intro h1 {
+        letter-spacing: -4px;
+    }
+
+    .creator-section {
+        padding: 35px 6% 75px;
+    }
+
+    .id-card {
+        padding: 25px 20px;
+        box-shadow: 7px 7px 0 #3155E7;
+    }
+
+    .id-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .id-card-content {
+        grid-template-columns: 1fr;
+    }
+
+    .id-details h2 {
+        font-size: 70px;
+    }
+
+    .id-photo-area {
+        min-height: 340px;
+        margin: 20px 0;
+    }
+
+    .photo-frame {
+        width: 230px;
+        height: 290px;
+    }
+
+    .id-card-footer {
+        flex-wrap: wrap;
+    }
+
+    .barcode {
+        font-size: 16px;
+    }
+
+    .card-caption {
+        font-size: 8px;
+    }
+
+    .about-story {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 80px 7%;
+    }
+
+    .story-content {
+        padding-top: 10px;
+    }
+
+    .creator-interests {
+        padding: 80px 7%;
+    }
+
+    .interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .interest-card {
+        min-height: 210px;
+    }
+
+    .about-ending {
+        padding: 90px 7%;
+    }
+
+    .about-ending h2 {
+        letter-spacing: -3px;
+    }
+
+    .ending-star {
+        right: 5%;
+        top: 5%;
+        font-size: 40px;
+    }
+
+}

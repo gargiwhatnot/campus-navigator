@@ -1,0 +1,627 @@
+/* =========================================
+   CAMPUS NAVIGATOR - EXPLORE PAGE
+========================================= */
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.explore-hero {
+    background: #FFF8E9;
+    padding: 70px 8% 35px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    overflow: hidden;
+}
+
+.explore-hero h1 {
+    font-size: clamp(55px, 7vw, 95px);
+    line-height: 0.95;
+    letter-spacing: -5px;
+    margin: 30px 0;
+}
+
+.explore-hero h1 span {
+    color: #3155E7;
+}
+
+.explore-hero-content > p {
+    max-width: 380px;
+    line-height: 1.8;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+
+/* HERO BUTTON */
+
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 22px;
+    background: #3155E7;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    transition: 0.25s ease;
+}
+
+.explore-btn:hover {
+    background: #F05A45;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   BUILDING ILLUSTRATION
+========================================= */
+
+.explore-hero-art {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 380px;
+}
+
+.art-building {
+    background: #F5D96B;
+    border: 3px solid #242424;
+    border-radius: 15px 15px 5px 5px;
+    padding: 25px;
+    width: 270px;
+    transform: rotate(-3deg);
+    box-shadow: 12px 12px 0 #3155E7;
+}
+
+.art-roof {
+    background: #F05A45;
+    padding: 15px;
+    text-align: center;
+    font-weight: 900;
+    border: 2px solid #242424;
+    margin-bottom: 15px;
+}
+
+.art-window-row {
+    display: flex;
+    justify-content: space-around;
+    margin: 18px 0;
+}
+
+.art-window-row span {
+    width: 42px;
+    height: 35px;
+    background: #B8C6F7;
+    border: 2px solid #242424;
+}
+
+.art-entrance {
+    background: #F3A6B8;
+    width: 90px;
+    padding: 25px 5px 10px;
+    margin: 20px auto 0;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 900;
+    border: 2px solid #242424;
+}
+
+.art-sticker {
+    position: absolute;
+    background: #F3A6B8;
+    border: 2px solid #242424;
+    border-radius: 50%;
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.sticker-one {
+    top: 15px;
+    right: 10%;
+}
+
+.sticker-two {
+    bottom: 20px;
+    left: 10%;
+    background: #A9D9CA;
+}
+
+
+/* =========================================
+   FLOOR SELECTOR SECTION
+========================================= */
+
+.floor-section {
+    padding: 45px 8% 15px;
+    background: #F3EBDD;
+}
+
+.floor-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.floor-heading .section-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.floor-heading h2 {
+    font-size: clamp(45px, 6vw, 75px);
+    line-height: 0.98;
+    margin: 15px 0;
+    letter-spacing: -4px;
+}
+
+.floor-heading h2 span {
+    color: #3155E7;
+}
+
+.floor-heading p {
+    color: #777;
+    line-height: 1.7;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   COMPACT HORIZONTAL FLOOR BUTTONS
+========================================= */
+
+.floor-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+
+/* INDIVIDUAL BUTTON */
+
+.floor-card {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    min-height: 92px;
+    padding: 14px 13px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    border: 2px solid #242424;
+    border-radius: 14px;
+
+    color: #242424;
+    text-decoration: none;
+    text-align: left;
+    font-family: inherit;
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        outline 0.25s ease;
+
+    overflow: hidden;
+}
+
+.floor-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 5px 5px 0 #242424;
+}
+
+.floor-card:focus-visible {
+    outline: 3px solid #3155E7;
+    outline-offset: 4px;
+}
+
+
+/* FLOOR NUMBER */
+
+.floor-number {
+    font-size: 31px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+
+/* FLOOR INFORMATION */
+
+.floor-card h3 {
+    font-size: 13px;
+    margin: 0 0 5px;
+    font-weight: 900;
+    white-space: nowrap;
+}
+
+.floor-card p {
+    font-size: 9px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+
+/* ARROW */
+
+.floor-arrow {
+    margin-left: auto;
+    font-size: 17px;
+    font-weight: 700;
+    transition: transform 0.25s ease;
+    flex-shrink: 0;
+}
+
+.floor-card:hover .floor-arrow {
+    transform: translate(3px, -3px);
+}
+
+
+/* SELECTED BUTTON */
+
+.floor-card.active {
+    outline: 2px solid #3155E7;
+    outline-offset: 3px;
+    box-shadow: 4px 4px 0 #3155E7;
+    transform: translateY(-3px);
+}
+
+
+/* FLOOR COLOURS */
+
+.basement-card {
+    background: #B8C6F7;
+}
+
+.first-card {
+    background: #F5B18D;
+}
+
+.second-card {
+    background: #A9D9CA;
+}
+
+.third-card {
+    background: #F5D96B;
+}
+
+.fourth-card {
+    background: #F3A6B8;
+}
+
+
+/* =========================================
+   SELECTED FLOOR DISPLAY
+========================================= */
+
+.floor-display-section {
+    padding: 15px 8% 70px;
+    background: #FFF8E9;
+    scroll-margin-top: 20px;
+}
+
+
+/* FLOOR PANELS */
+
+.floor-panel {
+    display: none;
+    animation: floorAppear 0.35s ease;
+}
+
+.floor-panel.active {
+    display: block;
+}
+
+@keyframes floorAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* FLOOR TOP LINE */
+
+.floor-topline {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #d8cebd;
+
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+
+/* FLOOR INFORMATION */
+
+.floor-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin: 25px 0;
+}
+
+.floor-info h2 {
+    font-size: clamp(45px, 6vw, 75px);
+    letter-spacing: -4px;
+    line-height: 1;
+    margin: 15px 0;
+}
+
+.floor-info h2 span {
+    color: #F05A45;
+}
+
+.floor-info p {
+    color: #777;
+    line-height: 1.7;
+}
+
+
+/* DEPARTMENT TAGS */
+
+.department-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.department-tags span {
+    background: #F5D96B;
+    border: 1.5px solid #242424;
+    border-radius: 30px;
+    padding: 12px 18px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   FLOOR MAP AREA
+========================================= */
+
+.map-placeholder {
+    min-height: 420px;
+    background: #F3EBDD;
+    border: 2px dashed #b9ae9b;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px;
+}
+
+.map-icon {
+    font-size: 35px;
+    color: #3155E7;
+    margin-bottom: 15px;
+}
+
+.map-placeholder h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.map-placeholder p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.map-coming-soon {
+    margin-top: 20px;
+    background: #F5D96B;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   PREVIOUS / NEXT FLOOR NAVIGATION
+========================================= */
+
+.floor-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 30px;
+    padding-top: 20px;
+
+    border-top: 1px solid #d8cebd;
+}
+
+.floor-navigation button {
+    background: transparent;
+    border: none;
+
+    color: #3155E7;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 900;
+
+    cursor: pointer;
+    padding: 10px 0;
+
+    transition: color 0.2s ease;
+}
+
+.floor-navigation button:hover {
+    color: #F05A45;
+}
+
+.floor-navigation button:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.floor-navigation > span {
+    color: #888;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .floor-section {
+        padding: 40px 6% 15px;
+    }
+
+    .floor-grid {
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding: 8px 5px 15px;
+        gap: 12px;
+        scrollbar-width: thin;
+    }
+
+    .floor-card {
+        flex: 0 0 175px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .explore-hero {
+        grid-template-columns: 1fr;
+        padding: 70px 6%;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .explore-hero-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .explore-hero-art {
+        min-height: 320px;
+    }
+
+    .floor-section {
+        padding: 35px 6% 12px;
+    }
+
+    .floor-display-section {
+        padding: 12px 6% 55px;
+    }
+
+    .floor-info {
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 20px 0;
+    }
+
+    .department-tags {
+        justify-content: flex-start;
+    }
+
+    .map-placeholder {
+        min-height: 300px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .explore-hero h1 {
+        letter-spacing: -3px;
+    }
+
+    .art-building {
+        width: 230px;
+    }
+
+    .art-window-row span {
+        width: 35px;
+        height: 30px;
+    }
+
+    .floor-heading h2 {
+        letter-spacing: -2px;
+    }
+
+    .floor-info h2 {
+        letter-spacing: -2px;
+    }
+
+    .floor-card {
+        flex: 0 0 155px;
+        min-height: 85px;
+        padding: 12px;
+    }
+
+    .floor-number {
+        font-size: 25px;
+    }
+
+    .floor-card h3 {
+        font-size: 12px;
+    }
+
+    .floor-card p {
+        font-size: 9px;
+    }
+
+    .floor-navigation button {
+        font-size: 10px;
+    }
+
+    .floor-navigation > span {
+        font-size: 8px;
+    }
+
+}

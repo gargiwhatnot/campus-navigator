@@ -1,0 +1,465 @@
+/* =================================
+   ACADEMIC BLOCKS HERO
+================================= */
+
+.blocks-hero {
+  min-height: 480px;
+  padding: 60px 8%;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 60px;
+  background: var(--cream);
+  overflow: hidden;
+}
+
+.blocks-hero-content {
+  max-width: 570px;
+}
+
+.blocks-hero h1 {
+  font: 400 clamp(60px, 7vw, 95px)/0.98 var(--display);
+  letter-spacing: -4px;
+  margin: 25px 0;
+}
+
+.blocks-hero h1 span {
+  color: var(--blue);
+}
+
+.blocks-hero-content > p {
+  max-width: 430px;
+  font: 400 15px/1.8 var(--body);
+  margin-bottom: 28px;
+}
+
+.blocks-hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 16px 22px;
+  background: var(--blue);
+  color: white;
+  text-decoration: none;
+  font: 700 11px var(--body);
+  letter-spacing: 1px;
+  transition: 0.25s;
+}
+
+.blocks-hero-button:hover {
+  background: var(--red);
+  transform: translateY(-3px);
+}
+
+
+/* HERO ILLUSTRATION */
+
+.blocks-hero-art {
+  position: relative;
+  max-width: 460px;
+  width: 100%;
+  margin: auto;
+}
+
+.blocks-art-card {
+  min-height: 350px;
+  background: var(--yellow);
+  border: 2px solid var(--ink);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(2deg);
+}
+
+.art-label,
+.art-caption {
+  position: absolute;
+  font: 700 9px var(--body);
+  letter-spacing: 1px;
+}
+
+.art-label {
+  top: 18px;
+  left: 18px;
+}
+
+.art-caption {
+  bottom: 18px;
+  right: 18px;
+}
+
+
+/* Small building illustration */
+
+.mini-building {
+  width: 190px;
+  position: relative;
+  margin-top: 25px;
+}
+
+.mini-roof {
+  height: 28px;
+  background: var(--red);
+  border: 2px solid var(--ink);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.mini-building-body {
+  background: var(--cream);
+  border: 2px solid var(--ink);
+  border-top: none;
+  padding: 15px 12px 0;
+  min-height: 170px;
+}
+
+.mini-window-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.mini-window-row span {
+  width: 30px;
+  height: 28px;
+  background: var(--blue);
+  border: 2px solid var(--ink);
+}
+
+.mini-door {
+  width: 35px;
+  height: 42px;
+  margin: auto;
+  background: var(--pink);
+  border: 2px solid var(--ink);
+  border-bottom: none;
+}
+
+.blocks-art-sticker {
+  position: absolute;
+  right: -25px;
+  bottom: 25px;
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  background: var(--red);
+  border: 2px solid var(--ink);
+  color: white;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font: 700 12px/1.5 var(--body);
+  transform: rotate(10deg);
+}
+
+
+/* =================================
+   INTRODUCTION
+================================= */
+
+.blocks-intro {
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+.blocks-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.blocks-intro-grid h2 {
+  font: 400 clamp(48px, 6vw, 75px)/1 var(--display);
+  letter-spacing: -3px;
+}
+
+.blocks-intro-grid h2 span {
+  color: var(--red);
+}
+
+.blocks-intro-grid p {
+  max-width: 450px;
+  font: 400 15px/1.9 var(--body);
+}
+
+
+/* =================================
+   BUILDING CARDS
+================================= */
+
+.building-list {
+  padding-top: 60px;
+  padding-bottom: 75px;
+  background: #f5eddb;
+}
+
+.building-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.building-card {
+  background: var(--cream);
+  border: 1px solid var(--ink);
+  min-width: 0;
+  transition: transform 0.25s ease;
+}
+
+.building-card:hover {
+  transform: translateY(-6px);
+}
+
+
+/* Building visual */
+
+.building-visual {
+  height: 245px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.block-a .building-visual {
+  background: var(--pink);
+}
+
+.block-b .building-visual {
+  background: var(--blue);
+}
+
+.block-c .building-visual {
+  background: var(--green);
+}
+
+.building-number {
+  position: absolute;
+  top: 15px;
+  left: 17px;
+  font: 700 11px var(--body);
+  z-index: 2;
+}
+
+.block-b .building-number {
+  color: white;
+}
+
+.building-letter {
+  position: absolute;
+  right: 12px;
+  bottom: -35px;
+  font: 400 180px/1 var(--display);
+  opacity: 0.16;
+  color: var(--ink);
+}
+
+.building-photo-placeholder {
+  width: 72%;
+  height: 72%;
+  border: 2px dashed var(--ink);
+  display: grid;
+  place-items: center;
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 248, 233, 0.25);
+}
+
+.building-photo-placeholder span {
+  font: 700 10px var(--body);
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+
+.building-type {
+  position: absolute;
+  bottom: 13px;
+  left: 15px;
+  z-index: 2;
+  font: 700 9px var(--body);
+  letter-spacing: 1px;
+}
+
+
+/* Building information */
+
+.building-card-info {
+  padding: 23px;
+}
+
+.building-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font: 700 9px var(--body);
+  letter-spacing: 1px;
+  color: var(--blue);
+}
+
+.building-card-info h3 {
+  font: 400 34px var(--display);
+  margin: 18px 0 10px;
+}
+
+.building-card-info p {
+  font: 400 13px/1.8 var(--body);
+  min-height: 70px;
+  margin-bottom: 20px;
+}
+
+.building-card-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: var(--yellow);
+  color: var(--ink);
+  text-decoration: none;
+  font: 700 10px var(--body);
+  letter-spacing: 1px;
+  border: 1px solid var(--ink);
+  transition: 0.25s;
+}
+
+.building-card-link:hover {
+  background: var(--red);
+  color: white;
+}
+
+.building-status {
+  display: block;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font: 700 9px var(--body);
+  letter-spacing: 0.8px;
+  color: #777;
+}
+
+
+/* =================================
+   BOTTOM SECTION
+================================= */
+
+.blocks-bottom {
+  padding-top: 65px;
+  padding-bottom: 70px;
+}
+
+.blocks-bottom-inner {
+  background: var(--pink);
+  border: 1px solid var(--ink);
+  padding: 45px 55px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+}
+
+.blocks-bottom h2 {
+  font: 400 clamp(40px, 5vw, 60px)/1 var(--display);
+  margin: 20px 0 12px;
+  letter-spacing: -2px;
+}
+
+.blocks-bottom h2 span {
+  color: var(--blue);
+}
+
+.blocks-bottom p {
+  font: 400 14px/1.7 var(--body);
+}
+
+.blocks-bottom-button {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 17px 22px;
+  background: var(--cream);
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  text-decoration: none;
+  font: 700 10px var(--body);
+  letter-spacing: 1px;
+  transition: 0.25s;
+}
+
+.blocks-bottom-button:hover {
+  background: var(--blue);
+  color: white;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+  .blocks-hero {
+    gap: 30px;
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .building-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .blocks-bottom-inner {
+    padding: 35px;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .blocks-hero {
+    grid-template-columns: 1fr;
+    padding: 55px 7%;
+    gap: 55px;
+  }
+
+  .blocks-hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .blocks-art-card {
+    min-height: 300px;
+  }
+
+  .blocks-intro {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .blocks-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .building-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .building-visual {
+    height: 260px;
+  }
+
+  .building-card-info p {
+    min-height: auto;
+  }
+
+  .blocks-bottom-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px 25px;
+  }
+
+}
