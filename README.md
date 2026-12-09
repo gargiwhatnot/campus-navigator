@@ -12,7 +12,6 @@ A playful, editorial-style campus guide built with HTML, CSS and vanilla JavaScr
 - CSS-drawn campus illustration
 - Explore cards and map preview
 - Mobile navigation
-- Sample directory search
 
 ## Next
 Replace sample directory entries with real college locations, then build the interactive floor-plan experience.

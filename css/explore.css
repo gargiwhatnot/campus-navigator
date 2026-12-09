@@ -180,7 +180,7 @@
 
 
 /* =========================================
-   COMPACT HORIZONTAL FLOOR BUTTONS
+   FLOOR BUTTONS
 ========================================= */
 
 .floor-grid {
@@ -191,9 +191,6 @@
     max-width: 1050px;
     margin: 0 auto;
 }
-
-
-/* INDIVIDUAL BUTTON */
 
 .floor-card {
     position: relative;
@@ -234,9 +231,6 @@
     outline-offset: 4px;
 }
 
-
-/* FLOOR NUMBER */
-
 .floor-number {
     font-size: 31px;
     font-weight: 900;
@@ -244,9 +238,6 @@
     line-height: 1;
     flex-shrink: 0;
 }
-
-
-/* FLOOR INFORMATION */
 
 .floor-card h3 {
     font-size: 13px;
@@ -261,9 +252,6 @@
     line-height: 1.4;
 }
 
-
-/* ARROW */
-
 .floor-arrow {
     margin-left: auto;
     font-size: 17px;
@@ -275,9 +263,6 @@
 .floor-card:hover .floor-arrow {
     transform: translate(3px, -3px);
 }
-
-
-/* SELECTED BUTTON */
 
 .floor-card.active {
     outline: 2px solid #3155E7;
@@ -319,9 +304,6 @@
     background: #FFF8E9;
     scroll-margin-top: 20px;
 }
-
-
-/* FLOOR PANELS */
 
 .floor-panel {
     display: none;
@@ -406,54 +388,137 @@
 
 
 /* =========================================
-   FLOOR MAP AREA
+   SVG FLOOR MAP VIEWER
 ========================================= */
 
-.map-placeholder {
-    min-height: 420px;
+.floor-map-viewer {
+    width: 100%;
     background: #F3EBDD;
-    border: 2px dashed #b9ae9b;
-    border-radius: 20px;
+    border: 2px solid #242424;
+    border-radius: 18px;
+    overflow: hidden;
+}
 
+
+/* MAP TOOLBAR */
+
+.map-toolbar {
     display: flex;
-    flex-direction: column;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
+    gap: 15px;
 
-    text-align: center;
-    padding: 30px;
-}
+    padding: 15px 20px;
 
-.map-icon {
-    font-size: 35px;
-    color: #3155E7;
-    margin-bottom: 15px;
-}
-
-.map-placeholder h3 {
-    font-size: 22px;
-    margin-bottom: 10px;
-}
-
-.map-placeholder p {
-    color: #777;
-    font-size: 13px;
-    line-height: 1.6;
-}
-
-.map-coming-soon {
-    margin-top: 20px;
     background: #F5D96B;
-    padding: 10px 15px;
-    border-radius: 30px;
-    font-size: 9px;
+    border-bottom: 2px solid #242424;
+}
+
+.map-toolbar > span {
+    font-size: 10px;
     font-weight: 900;
     letter-spacing: 1px;
 }
 
 
+/* ZOOM CONTROLS */
+
+.map-controls {
+    display: flex;
+    gap: 7px;
+    flex-shrink: 0;
+}
+
+.map-controls button {
+    width: 34px;
+    height: 34px;
+
+    border: 1.5px solid #242424;
+    border-radius: 8px;
+
+    background: #FFF8E9;
+    color: #242424;
+
+    font-size: 20px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.map-controls button:hover {
+    background: #3155E7;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.map-controls button:focus-visible {
+    outline: 3px solid #3155E7;
+    outline-offset: 3px;
+}
+
+
+/* MAP VIEWPORT */
+
+.map-viewport {
+    width: 100%;
+    height: 600px;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: auto;
+
+    background: #fff;
+    cursor: grab;
+
+    user-select: none;
+    touch-action: pan-x pan-y;
+}
+
+.map-viewport.grabbing {
+    cursor: grabbing;
+}
+
+.floor-map-image {
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    max-width: none;
+    max-height: none;
+
+    flex-shrink: 0;
+
+    object-fit: contain;
+    pointer-events: none;
+}
+
+/* MAP FOOTER */
+
+.map-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding: 13px 20px;
+
+    background: #F3EBDD;
+    border-top: 1px solid #d8cebd;
+
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #777;
+}
+
+
 /* =========================================
-   PREVIOUS / NEXT FLOOR NAVIGATION
+   FLOOR NAVIGATION
 ========================================= */
 
 .floor-navigation {
@@ -564,8 +629,22 @@
         justify-content: flex-start;
     }
 
-    .map-placeholder {
-        min-height: 300px;
+    .map-viewport {
+        height: 450px;
+        padding: 15px;
+    }
+
+    .map-toolbar {
+        padding: 12px;
+    }
+
+    .map-toolbar > span {
+        font-size: 8px;
+    }
+
+    .map-footer {
+        font-size: 7px;
+        padding: 12px;
     }
 
 }
@@ -622,6 +701,22 @@
 
     .floor-navigation > span {
         font-size: 8px;
+    }
+
+    .map-toolbar > span {
+        font-size: 7px;
+        letter-spacing: 0.5px;
+    }
+
+    .map-controls button {
+        width: 30px;
+        height: 30px;
+        font-size: 17px;
+    }
+
+    .map-footer {
+        font-size: 6px;
+        letter-spacing: 0.5px;
     }
 
 }
