@@ -197,7 +197,7 @@
 
 .cafe-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 22px;
   margin-top: 35px;
 }
@@ -888,7 +888,9 @@
 }
 
 
-/* NEST CAFE MENU */
+/* ==========================================
+   NESCAFÉ MENU
+========================================== */
 
 .nest-menu {
   background: #e5dfc9;
@@ -900,22 +902,30 @@
 .nest-menu-footer {
   display: flex;
   justify-content: space-between;
+  align-items: center;
+
   padding: 17px 25px;
+
   font: 700 9px var(--body);
   letter-spacing: 1.5px;
+
   background: #394b39;
   color: #fff8e9;
 }
 
 .nest-menu-content {
   padding: 40px;
+
   display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
+  grid-template-columns: 0.75fr 1.25fr;
   gap: 35px;
 }
 
+/* LEFT SIDE */
+
 .nest-menu-title {
   position: relative;
+  align-self: center;
 }
 
 .nest-menu-title > span {
@@ -934,14 +944,15 @@
   margin-top: 20px;
 }
 
+/* RIGHT SIDE - MENU LIST */
+
 .nest-menu-list {
   background: #f8f2e5;
-  padding: 15px 25px;
-  border-radius: 4px;
+  padding: 20px 25px;
 }
 
 .nest-menu-category {
-  padding: 17px 0;
+  padding: 16px 0;
   border-bottom: 1px dashed #8b806b;
 }
 
@@ -952,11 +963,41 @@
 .nest-menu-category h4 {
   font: 700 12px var(--body);
   letter-spacing: 1px;
-  margin-bottom: 7px;
+
+  color: #394b39;
+
+  padding-bottom: 9px;
+  margin-bottom: 5px;
+
+  border-bottom: 1px solid #c9bea6;
 }
 
-.nest-menu-category p {
-  font: 400 11px/1.6 var(--body);
+/* Individual menu items */
+
+.nest-menu-category .menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 15px;
+  padding: 8px 0;
+
+  font: 400 12px/1.5 var(--body);
+  border-bottom: 1px dotted #c9bea6;
+}
+
+.nest-menu-category .menu-item:last-child {
+  border-bottom: none;
+}
+
+.nest-menu-category .menu-item span:last-child {
+  font-weight: 800;
+  white-space: nowrap;
+  color: #394b39;
+}
+
+.nest-menu-footer {
+  justify-content: center;
 }
 
 
@@ -1392,3 +1433,610 @@
 .menu-display > .menu-board:not(.active) {
     display: none !important;
 }
+
+
+/* =====================================
+   MAHA CHAI OUTLET CARD
+===================================== */
+
+.maha-chai-art {
+  background: #f2c46d;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.maha-chai-cup {
+  width: 145px;
+  height: 105px;
+  background: #fff4df;
+  border: 5px solid #633d2e;
+  border-radius: 8px 8px 35px 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #633d2e;
+  font-size: 25px;
+  font-weight: 900;
+  transform: rotate(-5deg);
+  position: relative;
+}
+
+.maha-chai-cup::after {
+  content: "";
+  position: absolute;
+  width: 35px;
+  height: 45px;
+  border: 7px solid #633d2e;
+  border-left: none;
+  right: -38px;
+  top: 20px;
+  border-radius: 0 20px 20px 0;
+}
+
+.maha-chai-steam {
+  position: absolute;
+  top: -55px;
+  font-size: 48px;
+  color: #633d2e;
+}
+
+.maha-chai-spark {
+  position: absolute;
+  top: 25%;
+  right: 18%;
+  font-size: 35px;
+  color: #633d2e;
+}
+
+/* =====================================
+   SIDDI CAFE MENU
+===================================== */
+
+.siddi-menu-items {
+  margin-top: 25px;
+  display: grid;
+  gap: 24px;
+}
+
+.siddi-menu-category h4,
+.maha-category-panel h4 {
+  margin-bottom: 12px;
+  font-size: 17px;
+  letter-spacing: 2px;
+}
+
+/* =====================================
+   MAHA CHAI MENU BOARD
+===================================== */
+
+.maha-menu {
+  background: #f8e8c8;
+  color: #59382d;
+  padding: 35px;
+  border: 2px solid #59382d;
+}
+
+.maha-menu-header,
+.maha-menu-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #b99570;
+}
+
+.maha-menu-content {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 35px;
+  padding: 35px 0;
+}
+
+.maha-menu-title {
+  position: relative;
+  padding: 20px 0;
+}
+
+.maha-menu-title > span {
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 800;
+}
+
+.maha-menu-title h3 {
+  font-size: clamp(55px, 8vw, 100px);
+  line-height: 0.85;
+  margin: 25px 0;
+  font-weight: 900;
+  color: #a84e32;
+}
+
+.maha-menu-title p {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.maha-menu-right {
+  min-width: 0;
+}
+
+.maha-category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.maha-category-tab {
+  border: 1px solid #80553e;
+  background: transparent;
+  color: #59382d;
+  padding: 11px 13px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.maha-category-tab:hover,
+.maha-category-tab.active {
+  background: #a84e32;
+  color: #fff4df;
+  border-color: #a84e32;
+}
+
+.maha-category-content {
+  background: #fff8e9;
+  padding: 25px;
+  min-height: 260px;
+  border: 1px solid #d5b68d;
+}
+
+.maha-category-panel {
+  display: none;
+}
+
+.maha-category-panel.active {
+  display: block;
+  animation: mahaFade 0.25s ease;
+}
+
+.maha-category-panel h4 {
+  color: #a84e32;
+  border-bottom: 1px solid #d5b68d;
+  padding-bottom: 15px;
+}
+
+.maha-category-panel .menu-item,
+.siddi-menu-category .menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px dashed #d5b68d;
+  font-size: 14px;
+}
+
+.maha-category-panel .menu-item span:last-child,
+.siddi-menu-category .menu-item span:last-child {
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.maha-menu-footer {
+  padding-top: 15px;
+  padding-bottom: 0;
+  border-top: 1px solid #b99570;
+  border-bottom: none;
+}
+
+@keyframes mahaFade {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+  .maha-menu {
+    padding: 20px;
+  }
+
+  .maha-menu-content {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .maha-menu-title h3 {
+    font-size: 65px;
+  }
+
+  .maha-category-content {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .maha-menu-header,
+  .maha-menu-footer {
+    font-size: 9px;
+  }
+
+  .maha-category-tab {
+    font-size: 9px;
+    padding: 9px;
+  }
+}
+
+/* ==========================================
+   SEVEN OUTLETS - PYRAMID GRID
+========================================== */
+
+.cafe-grid {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+  align-items: stretch;
+}
+
+/* All outlet cards */
+
+.cafe-card {
+  grid-column: span 2;
+
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  height: 100%;
+}
+
+/* FIRST ROW - THREE CENTRED CARDS */
+
+.cafe-card:nth-child(1) {
+  grid-column: 2 / span 2;
+  grid-row: 1;
+}
+
+.cafe-card:nth-child(2) {
+  grid-column: 4 / span 2;
+  grid-row: 1;
+}
+
+.cafe-card:nth-child(3) {
+  grid-column: 6 / span 2;
+  grid-row: 1;
+}
+
+/* SECOND ROW - FOUR CARDS */
+
+.cafe-card:nth-child(4) {
+  grid-column: 1 / span 2;
+  grid-row: 2;
+}
+
+.cafe-card:nth-child(5) {
+  grid-column: 3 / span 2;
+  grid-row: 2;
+}
+
+.cafe-card:nth-child(6) {
+  grid-column: 5 / span 2;
+  grid-row: 2;
+}
+
+.cafe-card:nth-child(7) {
+  grid-column: 7 / span 2;
+  grid-row: 2;
+}
+
+
+/* ==========================================
+   COMPACT, UNIFORM OUTLET CARDS
+========================================== */
+
+.cafe-art {
+  height: 190px;
+  flex-shrink: 0;
+}
+
+.cafe-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  padding: 18px;
+}
+
+/* Uniform outlet heading space */
+
+.cafe-info h3 {
+  min-height: 2.2em;
+
+  display: flex;
+  align-items: flex-start;
+
+  font-size: 24px;
+  line-height: 1.1;
+
+  margin: 10px 0;
+}
+
+/* Uniform description space */
+
+.cafe-info p {
+  min-height: 55px;
+  font-size: 11px;
+  line-height: 1.65;
+
+  margin-bottom: 12px;
+}
+
+/* Location alignment */
+
+.cafe-location {
+  margin-top: auto;
+  margin-bottom: 12px;
+  padding-top: 10px;
+}
+
+/* Menu button */
+
+.cafe-info .view-menu-btn {
+  margin-top: 0;
+  align-self: stretch;
+}
+
+
+/* ==========================================
+   TABLET RESPONSIVE OUTLET GRID
+========================================== */
+
+@media (max-width: 1000px) {
+
+  .cafe-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .cafe-card:nth-child(n) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .cafe-art {
+    height: 210px;
+  }
+
+}
+
+
+/* ==========================================
+   MOBILE OUTLET GRID
+========================================== */
+
+@media (max-width: 600px) {
+
+  .cafe-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .cafe-card:nth-child(n) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .cafe-art {
+    height: 210px;
+  }
+
+  .cafe-info {
+    padding: 20px;
+  }
+
+}
+
+/* ==========================================
+   SIDDI CAFE MENU
+========================================== */
+
+.siddi-menu {
+  background: #f2c7a2;
+  color: #493225;
+  border: 2px solid #493225;
+}
+
+.siddi-menu-header,
+.siddi-menu-footer {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 16px 22px;
+
+  background: #493225;
+  color: #fff4df;
+
+  font: 700 9px var(--body);
+  letter-spacing: 1.5px;
+}
+
+.siddi-menu-content {
+  padding: 40px;
+
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 35px;
+}
+
+.siddi-menu-title {
+  align-self: center;
+}
+
+.siddi-menu-title > span {
+  font: 700 10px var(--body);
+  letter-spacing: 2px;
+}
+
+.siddi-menu-title h3 {
+  font: 400 clamp(55px, 7vw, 85px)/0.85 var(--display);
+  color: #a65332;
+  margin: 22px 0;
+}
+
+.siddi-menu-items {
+  background: #fff4df;
+  padding: 20px 25px;
+
+  display: grid;
+  gap: 20px;
+}
+
+.siddi-menu-category {
+  padding-bottom: 15px;
+  border-bottom: 1px dashed #c49a77;
+}
+
+.siddi-menu-category:last-child {
+  border-bottom: none;
+}
+
+.siddi-menu-category h4 {
+  margin-bottom: 10px;
+
+  font: 700 13px var(--body);
+  letter-spacing: 1px;
+  color: #a65332;
+}
+
+.siddi-menu-category .menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+
+  padding: 9px 0;
+  border-bottom: 1px dotted #d5b68d;
+
+  font: 400 12px var(--body);
+}
+
+.siddi-menu-category .menu-item:last-child {
+  border-bottom: none;
+}
+
+.siddi-menu-category .menu-item span:last-child {
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+@media (max-width: 650px) {
+
+  .siddi-menu-content {
+    grid-template-columns: 1fr;
+    padding: 25px 20px;
+  }
+
+}
+
+/* ==========================================
+   MAHA CHAI - SEVENTH OUTLET TAB
+========================================== */
+
+/* Tablet positioning */
+
+@media (min-width: 601px) and (max-width: 1000px) {
+
+  .menu-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .menu-tab[data-menu="maha"] {
+    grid-column: 2;
+    justify-self: stretch;
+  }
+
+}
+
+/* Mobile positioning */
+
+@media (max-width: 600px) {
+
+  .menu-tab[data-menu="maha"] {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 50%;
+    text-align: center;
+  }
+
+}
+
+/* ==========================================
+   REDUCED SECTION SPACING
+========================================== */
+
+.essentials-intro {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.cafeteria-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.menu-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.other-essentials {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.essentials-bottom {
+    padding-top: 35px;
+    padding-bottom: 40px;
+}
+
+
+/* MOBILE SECTION SPACING */
+
+@media (max-width: 650px) {
+
+    .essentials-intro,
+    .cafeteria-section,
+    .menu-section,
+    .other-essentials {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .essentials-bottom {
+        padding-top: 30px;
+        padding-bottom: 35px;
+    }
+
+}
+

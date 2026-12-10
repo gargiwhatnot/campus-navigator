@@ -459,3 +459,24 @@
   padding-top: 35px;
   padding-bottom: 55px;
 }
+
+.space-image-placeholder {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    position: relative;
+    overflow: hidden;
+}
+
+.space-image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.library-illustration {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
