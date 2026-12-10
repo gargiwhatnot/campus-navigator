@@ -1,9 +1,10 @@
+
 /* =================================
    ABOUT PAGE
 ================================= */
 
 .about-intro {
-    padding: 85px 8% 55px;
+    padding: 65px 8% 35px;
     background: #FFF8E9;
 }
 
@@ -31,7 +32,7 @@
 ================================= */
 
 .creator-section {
-    padding: 45px 8% 100px;
+    padding: 25px 8% 65px;
     background: #FFF8E9;
 }
 
@@ -40,21 +41,15 @@
 
 .id-card {
     position: relative;
-
     width: 100%;
     max-width: 1200px;
     min-height: 570px;
-
     margin: auto;
     padding: 35px 45px;
-
     background: #F3A6B8;
-
     border: 3px solid #242424;
     border-radius: 12px;
-
     box-shadow: 12px 12px 0 #3155E7;
-
     overflow: visible;
 }
 
@@ -65,7 +60,6 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding-bottom: 22px;
     border-bottom: 2px solid #242424;
 }
@@ -79,7 +73,6 @@
 .mini-logo {
     background: #3155E7;
     color: white;
-
     padding: 12px;
     font-size: 15px;
     font-weight: 900;
@@ -111,7 +104,6 @@
     display: grid;
     grid-template-columns: 1.5fr 1fr;
     gap: 40px;
-
     padding: 45px 0 30px;
 }
 
@@ -177,9 +169,7 @@
     background: #FFF8E9;
     border: 1.5px solid #242424;
     border-radius: 30px;
-
     padding: 8px 13px;
-
     font-size: 10px;
     font-weight: 800;
 }
@@ -191,41 +181,29 @@
 
 .id-photo-area {
     position: relative;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     min-height: 350px;
 }
 
 .photo-frame {
     position: relative;
-
     width: 260px;
     height: 320px;
-
     background: #F5D96B;
-
     border: 3px solid #242424;
-
     padding: 10px;
-
     transform: rotate(4deg);
-
     box-shadow: 8px 8px 0 #242424;
-
     z-index: 2;
 }
 
 .creator-photo {
     width: 100%;
     height: 100%;
-
     object-fit: cover;
-
     border: 2px solid #242424;
-
     display: block;
 }
 
@@ -234,20 +212,14 @@
 
 .photo-caption {
     position: absolute;
-
     top: 0;
     right: 0;
-
     z-index: 4;
-
     background: #3155E7;
     color: white;
-
     padding: 12px 18px;
-
     font-size: 12px;
     font-weight: 900;
-
     transform: rotate(8deg);
 }
 
@@ -260,26 +232,18 @@
 
 .photo-sticker {
     position: absolute;
-
     bottom: 0;
     right: 0;
-
     z-index: 4;
-
     background: #F5D96B;
-
     border: 2px solid #242424;
     border-radius: 50%;
-
     width: 75px;
     height: 75px;
-
     display: grid;
     place-items: center;
-
     font-size: 12px;
     font-weight: 900;
-
     transform: rotate(-12deg);
 }
 
@@ -290,10 +254,8 @@
 
 .card-star {
     position: absolute;
-
     font-size: 28px;
     color: #3155E7;
-
     z-index: 5;
 }
 
@@ -340,9 +302,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-
     padding-top: 20px;
-
     border-top: 2px solid #242424;
 }
 
@@ -360,10 +320,8 @@
 
 .verified-stamp {
     background: #A9D9CA;
-
     border: 1.5px solid #242424;
     border-radius: 30px;
-
     padding: 10px 14px;
 }
 
@@ -373,10 +331,8 @@
 .card-caption {
     display: flex;
     justify-content: space-between;
-
     max-width: 1200px;
-    margin: 35px auto 0;
-
+    margin: 25px auto 0;
     font-size: 10px;
     font-weight: 900;
     letter-spacing: 2px;
@@ -391,9 +347,7 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 80px;
-
-    padding: 120px 10%;
-
+    padding: 55px 10%;
     background: #F3EBDD;
 }
 
@@ -409,7 +363,7 @@
 }
 
 .story-content {
-    padding-top: 35px;
+    padding-top: 25px;
 }
 
 .story-content p {
@@ -432,7 +386,7 @@
 ================================= */
 
 .creator-interests {
-    padding: 110px 8%;
+    padding: 70px 8%;
     background: #FFF8E9;
 }
 
@@ -440,7 +394,7 @@
     font-size: clamp(50px, 6vw, 75px);
     line-height: 0.95;
     letter-spacing: -4px;
-    margin: 25px 0 50px;
+    margin: 20px 0 35px;
 }
 
 .creator-interests h2 span {
@@ -455,13 +409,10 @@
 
 .interest-card {
     position: relative;
-
     min-height: 250px;
     padding: 30px;
-
     border: 2px solid #242424;
     border-radius: 15px;
-
     transition: transform 0.25s ease,
                 box-shadow 0.25s ease;
 }
@@ -491,7 +442,6 @@
     position: absolute;
     right: 25px;
     bottom: 20px;
-
     font-size: 40px;
 }
 
@@ -514,13 +464,10 @@
 
 .about-ending {
     position: relative;
-
-    padding: 110px 8%;
+    padding: 75px 8%;
     text-align: center;
-
     background: #3155E7;
     color: white;
-
     overflow: hidden;
 }
 
@@ -534,7 +481,7 @@
     font-size: clamp(55px, 8vw, 95px);
     line-height: 0.95;
     letter-spacing: -5px;
-    margin: 30px 0;
+    margin: 25px 0;
 }
 
 .about-ending h2 span {
@@ -543,19 +490,14 @@
 
 .about-explore-btn {
     display: inline-block;
-
     padding: 17px 25px;
-
     background: #F5D96B;
     color: #242424;
-
     border: 2px solid #242424;
     border-radius: 40px;
-
     text-decoration: none;
     font-size: 11px;
     font-weight: 900;
-
     transition: transform 0.2s ease;
 }
 
@@ -567,7 +509,6 @@
     position: absolute;
     right: 12%;
     top: 20%;
-
     font-size: 75px;
     color: #F3A6B8;
 }
@@ -595,7 +536,7 @@
 
     .about-story {
         gap: 40px;
-        padding: 90px 7%;
+        padding: 65px 7%;
     }
 
     .interest-grid {
@@ -608,7 +549,7 @@
 @media (max-width: 600px) {
 
     .about-intro {
-        padding: 65px 7% 35px;
+        padding: 50px 7% 25px;
     }
 
     .about-intro h1 {
@@ -616,7 +557,7 @@
     }
 
     .creator-section {
-        padding: 35px 6% 75px;
+        padding: 25px 6% 50px;
     }
 
     .id-card {
@@ -663,7 +604,7 @@
     .about-story {
         grid-template-columns: 1fr;
         gap: 15px;
-        padding: 80px 7%;
+        padding: 55px 7%;
     }
 
     .story-content {
@@ -671,7 +612,7 @@
     }
 
     .creator-interests {
-        padding: 80px 7%;
+        padding: 55px 7%;
     }
 
     .interest-grid {
@@ -683,7 +624,7 @@
     }
 
     .about-ending {
-        padding: 90px 7%;
+        padding: 65px 7%;
     }
 
     .about-ending h2 {
